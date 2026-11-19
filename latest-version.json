@@ -1,8 +1,8 @@
 {
   "_help": "Atualize 'latestVersion' a cada release. Para forçar todos a atualizarem (segurança), aumente 'minSupportedVersion' até a versão mínima aceitável.",
-  "latestVersion": "2.0.1",
+  "latestVersion": "2.0.2",
   "minSupportedVersion": "1.0.0",
-  "releaseNotes": "O que mudou na versão Zephy 2.0.1:\r\n\r\nAdicionado o atalho “Voar agora” quando a previsão de hoje estiver favorável.\r\nMelhoradas a confiabilidade da velocidade GPS e a detecção de decolagem.\r\nAprimorados os alertas SOS e a consistência dos idiomas.\r\nMelhorias gerais de estabilidade.",
+  "releaseNotes": "**O que mudou na versão Zephy 2.0.2:**\r\n\r\n- Compare previsões GFS e ECMWF e consulte janelas de voo em outras cidades e países.\r\n- Explicações mais claras quando as condições meteorológicas não são recomendadas.\r\n- Melhorias na exibição do vento relativo, setas do mapa mais visíveis e anúncios de voz mais claros.\r\n- Descubra destinos cênicos próximos com buscas em raios de 25 km e 50 km.\r\n- Edite contatos SOS diretamente e acesse os campos com mais facilidade ao abrir o teclado.\r\n- Ajuda reorganizada em português e inglês, com busca aprimorada.\r\n- Correções nas atualizações do clima, nos diálogos do cockpit e na estabilidade geral.",
   "ios": {
     "storeUrl": "https://apps.apple.com/app/id6764019387"
   },
